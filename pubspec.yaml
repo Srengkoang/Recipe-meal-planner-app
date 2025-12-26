@@ -1,0 +1,36 @@
+name: recipe_planner_app
+description: "A new Flutter project."
+
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.20.0    # latest compatible with firebase_core ^2.32.0
+  cloud_firestore: ^4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  assets:
+    - assets/download (7).png
+    - assets/delete.png
+    - assets/edit.png
+    - assets/plus.png
+    - assets/download (8).png
+    - assets/download (9).png
+    - assets/download (10).png
+    - assets/download (11).png
+    - assets/download (12).png
+    - assets/download (13).png
+    - assets/download (14).png
+    - assets/Easy-Homemade-Kimichi-1-1200.jpg
+

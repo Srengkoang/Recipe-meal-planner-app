@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "364698084776",
+    "project_id": "recipe-planner-app-31a13",
+    "storage_bucket": "recipe-planner-app-31a13.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:364698084776:android:6976e6b06899ed1ef8e99d",
+        "android_client_info": {
+          "package_name": "com.example.recipe_planner_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYKoRt-mnvmAMRq0A26a-vs-ecH6Eqk94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
